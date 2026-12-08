@@ -60,14 +60,6 @@
 
 <p align="right"><a href="https://github.com/NTBinh1206?tab=repositories">View all repositories →</a></p>
 
-<h2>What I'm working on</h2>
-
-<ul>
-  <li>📤 <b>UDM_10</b> – A multi-file upload app (Network Programming course)</li>
-  <li>🎮 <b>Unknown World</b> – A 2D adventure game made with Godot 4</li>
-  <li>🌱 Learning web frameworks to become a fullstack developer</li>
-</ul>
-
 <h2>My GitHub contributions summary</h2>
 
 <p align="center">
